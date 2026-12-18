@@ -1,10 +1,10 @@
-﻿//#define DEBUG_FASTERSCROLL
+//#define DEBUG_FASTERSCROLL
 using UnityEngine;
 using HMUI;
 using IPA.Utilities;
 using VRUIControls;
 using System.Linq;
-using BeatSaber.Haptics;
+using Libraries.HM.HMLib.VR;
 
 #if DEBUG_FASTERSCROLL
 using System.Collections;
